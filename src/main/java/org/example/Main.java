@@ -1,18 +1,10 @@
-package live;
+package org.example;
 
-
-/**
- * Punto de entrada para ejercicios de live coding.
- *
- * Ejecutar con:
- *   mvn compile exec:java
- *
- * O desde el IDE: Run > Main
- */
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         System.out.println("================================\n");
-
         // -------- TU CÓDIGO AQUÍ --------
 
         // ---------------------------------
@@ -24,10 +16,4 @@ public class Main {
     // ============================================
     // ESPACIO PARA TUS FUNCIONES / ALGORITMOS
     // ============================================
-
 }
-
-
-
-
-
